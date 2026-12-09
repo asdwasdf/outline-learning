@@ -1,0 +1,27 @@
+{
+  "name": "outline-from-zero",
+  "version": "1.0.0",
+  "packageManager": "yarn@4.18.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx watch server/main.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/koa": "^3.0.3",
+    "prettier": "3.10.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@koa/bodyparser": "^6.1.0",
+    "@koa/router": "^15.7.1",
+    "koa": "^3.3.0",
+    "zod": "^4.6.7"
+  }
+}
